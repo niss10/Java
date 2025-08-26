@@ -1,0 +1,28 @@
+Methods:
+    Methods help you organize code into reusable blocks, making your programs cleaner and more efficient.
+    Defining a Method:
+        returnType methodName(parameters) {
+            // Code to execute
+            return value; // If returnType isn't void
+        }
+        returnType: What the method gives back (e.g., int, String, or void for no return).
+        methodName: A descriptive name (e.g., calculateTotal).
+        parameters: Inputs the method needs (optional).
+
+        Example:
+            int add(int a, int b) {
+                return a + b;
+            }
+
+    Calling a Method:
+        Use the method name and pass arguments if needed:
+        int sum = add(5, 3); // sum is 8
+
+    The main Method:
+        The public static void main(String[] args) you’ve been using is a special method—it’s where your program starts.
+    
+    Key Notes:
+        - static methods belong to the class and can be called without creating an object (we’ll cover objects on Day 2).
+        - Methods with void return nothing, so no return statement is needed.
+        - Parameters let methods work with different inputs, making them flexible.
+        - Keep method names clear and descriptive (e.g., calculateArea, not ca).
