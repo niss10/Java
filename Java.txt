@@ -26,3 +26,86 @@ Methods:
         - Methods with void return nothing, so no return statement is needed.
         - Parameters let methods work with different inputs, making them flexible.
         - Keep method names clear and descriptive (e.g., calculateArea, not ca).
+
+----------------------------------------------------------------------------------------------------------
+Classes and Objects
+    Java is an object-oriented language, meaning it organizes code around "objects" that represent real-world things (e.g., a car, a person). A class is a blueprint for creating objects.
+
+    What’s a Class?
+        A class defines properties (data, like variables) and behaviors (methods) of an object.
+        Example: A Car class might have properties like color and speed, and behaviors like drive().
+
+    What’s an Object?
+        An object is an instance of a class. You create objects from a class to use its properties and methods.
+        Example: Car myCar = new Car(); creates a Car object.
+
+    Creating a Class:
+        public class ClassName {
+            // Fields (variables)
+            dataType fieldName;
+
+            // Methods
+            returnType methodName(parameters) {
+            // Code
+            }
+        }
+
+    Constructors:
+        A constructor is a special method to initialize objects. It has the same name as the class and no return type.
+        public className(){
+            // initialization
+
+        }
+
+    Key Notes:
+        new Student() creates a new object from the Student class.
+        Fields (e.g., name, age) store data for each object.
+        Use the dot operator (.) to access fields or methods (e.g., student1.name).
+        Each object has its own copy of the fields (e.g., student1.name is separate from student2.name).
+
+------------------------------------------------------------------------------------------------------------------
+Arrays and ArrayLists
+    Sometimes you need to store a collection of data, like a list of grades or names. Java provides arrays and ArrayLists for this.
+
+    1. Arrays:
+        - An array is a fixed-size collection of elements of the same data type.
+        - Syntax:
+                dataType[] arrayName = new dataType[size];
+        
+        - Example:
+                int[] grades = new int[3]; // Array to hold 3 integers
+                grades[0] = 90; // Index starts at 0
+                grades[1] = 85;
+                grades[2] = 78;
+            
+        - You can also initialize directly:
+                int[] grades = {90, 85, 78};
+        
+    2. ArrayLists:
+        - An ArrayList is a flexible, resizable list (unlike arrays, which have a fixed size).
+        - Requires importing: import java.util.ArrayList;.
+        - Syntax:
+                ArrayList<DataType> listName = new ArrayList<>();
+        
+    - Example:
+        ArrayList<String> names = new ArrayList<>();
+        names.add("Alice"); // Add elements
+        names.add("Bob");
+
+    3. Accessing and Looping:
+        - Arrays: Use index (e.g., grades[0]).
+        - ArrayLists: Use methods like get(index) or add(element).
+        - Loop through them with a for loop or enhanced for loop:
+            
+            for (int grade : grades) { // Enhanced for loop
+                System.out.println(grade);
+            }
+
+    6. Key Notes:
+        - Arrays are fixed in size; ArrayLists can grow or shrink.
+        - Use array.length for arrays and list.size() for ArrayLists.
+        - ArrayLists work with objects (e.g., String, Integer), not primitives like int. Use Integer for numbers if needed.
+        - Don’t forget the import java.util.ArrayList; at the top.
+        - Array and ArrayList both are different and both use different method for array operation  
+
+------------------------------------------------------------------------------------------------------------------
